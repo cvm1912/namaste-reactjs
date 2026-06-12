@@ -10,13 +10,15 @@ const jsxHeading = (
 
 // title component 
 const Title =()=>{
-    return <h1 className="heading">This is Title</h1>
+    return <p className="title">This is Title</p>
 }
-// React Component
+
+const message = "Hello how are you doing?";
+// component composition 
 const HeadingComponent = () =>(
    <div className="container">
      < Title/>
-     <h1 className="heading">This is Heading</h1>
+     <h1 className="heading">{message}</h1>
     </div>
 );
 
