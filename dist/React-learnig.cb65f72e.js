@@ -207,11 +207,11 @@
       });
     }
   }
-})({"hSd1z":[function(require,module,exports,__globalThis) {
+})({"9QjKE":[function(require,module,exports,__globalThis) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = null;
-var HMR_SERVER_PORT = 57676;
+var HMR_SERVER_PORT = 1234;
 var HMR_SECURE = false;
 var HMR_ENV_HASH = "439701173a9199ea";
 var HMR_USE_SSE = false;
@@ -729,6 +729,7 @@ var _client = require("react-dom/client");
 var _clientDefault = parcelHelpers.interopDefault(_client);
 var _restaurantCard = require("./RestaurantCard");
 var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
+var _data = require("./data");
 /**
  * Header
  * - Logo
@@ -747,7 +748,7 @@ var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
  */ const Header = ()=>{
     const logo = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrONnVO6koUTI2U-v1fsJVM0P0EPMn7Vo1Zw&s";
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "header flex justify-between items-center p-2 shadow-xl",
+        className: "header flex justify-between items-center p-2 shadow-xl sticky top-0 bg-white z-10",
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                 className: "logo-container ml-10",
@@ -757,12 +758,12 @@ var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
                     className: "logo h-20 w-full"
                 }, void 0, false, {
                     fileName: "App.js",
-                    lineNumber: 27,
+                    lineNumber: 28,
                     columnNumber: 17
                 }, undefined)
             }, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 26,
+                lineNumber: 27,
                 columnNumber: 13
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -774,45 +775,45 @@ var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
                             children: "Home"
                         }, void 0, false, {
                             fileName: "App.js",
-                            lineNumber: 31,
+                            lineNumber: 32,
                             columnNumber: 21
                         }, undefined),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                             children: "About"
                         }, void 0, false, {
                             fileName: "App.js",
-                            lineNumber: 32,
+                            lineNumber: 33,
                             columnNumber: 21
                         }, undefined),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                             children: "Contact Us"
                         }, void 0, false, {
                             fileName: "App.js",
-                            lineNumber: 33,
+                            lineNumber: 34,
                             columnNumber: 21
                         }, undefined),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                             children: "Cart"
                         }, void 0, false, {
                             fileName: "App.js",
-                            lineNumber: 34,
+                            lineNumber: 35,
                             columnNumber: 21
                         }, undefined)
                     ]
                 }, void 0, true, {
                     fileName: "App.js",
-                    lineNumber: 30,
+                    lineNumber: 31,
                     columnNumber: 17
                 }, undefined)
             }, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 29,
+                lineNumber: 30,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "App.js",
-        lineNumber: 25,
+        lineNumber: 26,
         columnNumber: 9
     }, undefined);
 };
@@ -826,48 +827,27 @@ const Body = ()=>{
                 children: "Search"
             }, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 44,
+                lineNumber: 45,
                 columnNumber: 13
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "restaurant-list flex gap-5 mt-5",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _restaurantCardDefault.default), {
-                        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx4lW4Cg7I2G0WokYTXvEkT9ADBpRyqHLrSRe66bxeZ2b4J16p6Ka0mbTd&s=10",
-                        name: "Meghna Foods",
-                        price: "500",
-                        rating: "4.5",
-                        time: "30 mins",
-                        distance: "1.5 km",
-                        description: "Delicious food from the heart of the city. Experience the taste of tradition with every bite."
-                    }, void 0, false, {
+                className: "grid grid-cols-4 gap-5 mt-5",
+                children: (0, _data.restaurants).map((res)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _restaurantCardDefault.default), {
+                        resData: res
+                    }, res.id, false, {
                         fileName: "App.js",
-                        lineNumber: 46,
-                        columnNumber: 17
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _restaurantCardDefault.default), {
-                        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx4lW4Cg7I2G0WokYTXvEkT9ADBpRyqHLrSRe66bxeZ2b4J16p6Ka0mbTd&s=10",
-                        name: "Restaurant Name",
-                        price: "$20",
-                        rating: "4.5",
-                        time: "30 mins",
-                        distance: "1.5 km",
-                        description: "Lorem ipsum dolor sit amet lorem ipsum dolor sit amet"
-                    }, void 0, false, {
-                        fileName: "App.js",
-                        lineNumber: 55,
-                        columnNumber: 17
-                    }, undefined)
-                ]
-            }, void 0, true, {
+                        lineNumber: 48,
+                        columnNumber: 21
+                    }, undefined))
+            }, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 45,
+                lineNumber: 46,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "App.js",
-        lineNumber: 43,
+        lineNumber: 44,
         columnNumber: 9
     }, undefined);
 };
@@ -877,7 +857,7 @@ const Footer = ()=>{
         className: "footer"
     }, void 0, false, {
         fileName: "App.js",
-        lineNumber: 71,
+        lineNumber: 57,
         columnNumber: 9
     }, undefined);
 };
@@ -888,23 +868,23 @@ const AppLayout = ()=>{
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(Header, {}, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 78,
+                lineNumber: 64,
                 columnNumber: 13
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(Body, {}, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 79,
+                lineNumber: 65,
                 columnNumber: 13
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(Footer, {}, void 0, false, {
                 fileName: "App.js",
-                lineNumber: 80,
+                lineNumber: 66,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "App.js",
-        lineNumber: 77,
+        lineNumber: 63,
         columnNumber: 9
     }, undefined);
 };
@@ -912,7 +892,7 @@ _c3 = AppLayout;
 const root = (0, _clientDefault.default).createRoot(document.getElementById("root"));
 root.render(/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(AppLayout, {}, void 0, false, {
     fileName: "App.js",
-    lineNumber: 86,
+    lineNumber: 72,
     columnNumber: 13
 }, undefined));
 var _c, _c1, _c2, _c3;
@@ -926,7 +906,7 @@ $RefreshReg$(_c3, "AppLayout");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","react-dom/client":"hrvwu","./RestaurantCard":"aUFG8","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"dVPUn":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","react-dom/client":"hrvwu","./RestaurantCard":"aUFG8","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","./data":"fFIED"}],"dVPUn":[function(require,module,exports,__globalThis) {
 'use strict';
 module.exports = require("ee51401569654d91");
 
@@ -17594,59 +17574,61 @@ var _jsxDevRuntime = require("react/jsx-dev-runtime");
 var _react = require("react");
 var _reactDefault = parcelHelpers.interopDefault(_react);
 var _lucideReact = require("lucide-react");
-const RestaurantCard = ({ img, name, price, rating, time, distance, description })=>{
+const RestaurantCard = ({ resData })=>{
+    const { name, img, cuisines, rating, time, distance, price } = resData;
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "restaurant-card w-80 border border-gray-200 rounded-xl shadow-md overflow-hidden",
+        className: "restaurant-card border border-gray-200 rounded-xl shadow-md overflow-hidden",
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
                 src: img,
-                alt: "restaurant-image",
-                className: "w-full h-48 object-cover shadow-xl"
+                alt: name,
+                className: "w-full h-48 object-cover"
             }, void 0, false, {
                 fileName: "RestaurantCard.js",
-                lineNumber: 7,
+                lineNumber: 9,
                 columnNumber: 13
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "p-2",
+                className: "p-3",
                 children: [
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         className: "flex items-center justify-between",
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
-                                className: "text-xl font-semibold",
+                                className: "text-lg font-semibold",
                                 children: name
                             }, void 0, false, {
                                 fileName: "RestaurantCard.js",
-                                lineNumber: 10,
+                                lineNumber: 12,
                                 columnNumber: 21
                             }, undefined),
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                className: "text-sm text-gray-500",
                                 children: price
                             }, void 0, false, {
                                 fileName: "RestaurantCard.js",
-                                lineNumber: 11,
+                                lineNumber: 13,
                                 columnNumber: 21
                             }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "RestaurantCard.js",
-                        lineNumber: 9,
+                        lineNumber: 11,
                         columnNumber: 17
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                         className: "text-gray-500 text-sm mt-1",
-                        children: description
+                        children: cuisines
                     }, void 0, false, {
                         fileName: "RestaurantCard.js",
-                        lineNumber: 13,
+                        lineNumber: 15,
                         columnNumber: 17
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         className: "border-b border-gray-300 my-2"
                     }, void 0, false, {
                         fileName: "RestaurantCard.js",
-                        lineNumber: 14,
+                        lineNumber: 16,
                         columnNumber: 17
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -17661,20 +17643,20 @@ const RestaurantCard = ({ img, name, price, rating, time, distance, description 
                                         color: "gold"
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 17,
+                                        lineNumber: 19,
                                         columnNumber: 25
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                                         children: rating
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 17,
+                                        lineNumber: 19,
                                         columnNumber: 68
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "RestaurantCard.js",
-                                lineNumber: 16,
+                                lineNumber: 18,
                                 columnNumber: 21
                             }, undefined),
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
@@ -17684,20 +17666,20 @@ const RestaurantCard = ({ img, name, price, rating, time, distance, description 
                                         size: 16
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 20,
+                                        lineNumber: 22,
                                         columnNumber: 25
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                                         children: time
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 20,
+                                        lineNumber: 22,
                                         columnNumber: 44
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "RestaurantCard.js",
-                                lineNumber: 19,
+                                lineNumber: 21,
                                 columnNumber: 21
                             }, undefined),
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
@@ -17707,46 +17689,46 @@ const RestaurantCard = ({ img, name, price, rating, time, distance, description 
                                         size: 16
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 23,
+                                        lineNumber: 25,
                                         columnNumber: 25
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                                         children: distance
                                     }, void 0, false, {
                                         fileName: "RestaurantCard.js",
-                                        lineNumber: 23,
+                                        lineNumber: 25,
                                         columnNumber: 45
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "RestaurantCard.js",
-                                lineNumber: 22,
+                                lineNumber: 24,
                                 columnNumber: 21
                             }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "RestaurantCard.js",
-                        lineNumber: 15,
+                        lineNumber: 17,
                         columnNumber: 17
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                        className: "mt-5 bg-orange-500 text-white px-4 py-2 rounded-xl w-full",
+                        className: "mt-3 bg-orange-500 text-white px-4 py-2 rounded-xl w-full",
                         children: "Order Now"
                     }, void 0, false, {
                         fileName: "RestaurantCard.js",
-                        lineNumber: 26,
+                        lineNumber: 28,
                         columnNumber: 17
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "RestaurantCard.js",
-                lineNumber: 8,
+                lineNumber: 10,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "RestaurantCard.js",
-        lineNumber: 6,
+        lineNumber: 8,
         columnNumber: 9
     }, undefined);
 };
@@ -29663,6 +29645,73 @@ function $da9882e673ac146b$var$ErrorOverlay() {
     return null;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}]},["hSd1z","blcJa"], "blcJa", "parcelRequiref585", {}, null, null, "http://localhost:57676")
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"fFIED":[function(require,module,exports,__globalThis) {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "restaurants", ()=>restaurants);
+const restaurants = [
+    {
+        id: 1,
+        name: "Meghna Foods",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/czuzmh1dak46li6e7lg6",
+        cuisines: "Biryani, North Indian, Mughlai",
+        rating: "4.5",
+        time: "30 mins",
+        distance: "1.5 km",
+        price: "\u20B9300 for two"
+    },
+    {
+        id: 2,
+        name: "KFC",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/nub2lwdui60bsshurmai",
+        cuisines: "Burgers, Fast Food, Rolls",
+        rating: "4.2",
+        time: "25 mins",
+        distance: "2.1 km",
+        price: "\u20B9400 for two"
+    },
+    {
+        id: 3,
+        name: "Pizza Hut",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/boaycydgxiynjgszw93h",
+        cuisines: "Pizzas, Pastas, Italian",
+        rating: "4.0",
+        time: "35 mins",
+        distance: "3.0 km",
+        price: "\u20B9500 for two"
+    },
+    {
+        id: 4,
+        name: "Domino's",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/mpxtgusple2pwncz9txq",
+        cuisines: "Pizzas, Pastas, Desserts",
+        rating: "4.3",
+        time: "20 mins",
+        distance: "1.2 km",
+        price: "\u20B9350 for two"
+    },
+    {
+        id: 5,
+        name: "Subway",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/zyddmrk7ligq36zpexp8",
+        cuisines: "Healthy Food, Salads, Wraps",
+        rating: "3.9",
+        time: "15 mins",
+        distance: "0.8 km",
+        price: "\u20B9250 for two"
+    },
+    {
+        id: 6,
+        name: "Burger King",
+        img: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/lm3oo69rgcqaaeag7qjd",
+        cuisines: "Burgers, Beverages, Desserts",
+        rating: "4.1",
+        time: "28 mins",
+        distance: "2.5 km",
+        price: "\u20B9300 for two"
+    }
+];
+
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}]},["9QjKE","blcJa"], "blcJa", "parcelRequiref585", {}, null, null, "http://localhost:1234")
 
 //# sourceMappingURL=React-learnig.cb65f72e.js.map
